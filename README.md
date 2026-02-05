@@ -1,5 +1,4 @@
 
-
 # NoteApp project with React js & Redux Toolkit
 
 
